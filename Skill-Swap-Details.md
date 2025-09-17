@@ -8,6 +8,7 @@ and audio style.
 
 4. [[images/IMG20250917092212.jpg]]
 [[images/login.jpeg]]
+[[images/home.jpeg]]
 5.**Usage**:
 1. User Registration & Login
 2. Profile Setup
