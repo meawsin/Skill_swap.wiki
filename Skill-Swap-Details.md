@@ -1,4 +1,12 @@
-1. Team and Title Details: Skill Swap
+1. Team and Title Details: 
+Skill Swap
+* ABD Al Mohsin Siraj-2254901009
+* Mridula Mozid-2254901035
+* Samiul Hossen Sarkar Santo-2254901079
+* Nishat Tasneem-2254901085
+* Md. Shehab Uddin-2254901121
+* Md.Mubtasim Abedin Jaowad-2254901123
+
 2. Overview of the project.
 In a world where learning is no longer limited to classrooms, SkillSwap introduces a “knowledge exchange” model where people can exchange their knowledge freely and meaningfully. This is a web based platform, easily accessible from laptops, tablets, or smartphones, so users can connect anytime, anywhere. Our visual style is modern, minimal, and trust-driven, with clean layouts, structured grids, and a consistent green-and-white palette that balances professionalism with accessibility. Gentle notification sounds mark important updates, like a new message, resource update, or deadline, while keeping the overall experience smooth and focused.
 3. Process Flow
