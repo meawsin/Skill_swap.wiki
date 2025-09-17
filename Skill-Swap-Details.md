@@ -6,7 +6,8 @@ and audio style.
 3. Process Flow
 ![Process Flow for Skill Swap](Resources/Images/project_flow.jpg)
 
-4. [[images/IMG20250917092212.jpg]]
+4. User Interface 
+[[images/IMG20250917092212.jpg]]
 [[images/login.jpeg]]
 [[images/home.jpeg]]
 5.**Usage**:
