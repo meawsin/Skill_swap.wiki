@@ -1,8 +1,13 @@
 1. Team and Title Details: Skill Swap
 2. Overview of the project.
 In a world where learning is no longer limited to classrooms, SkillSwap introduces a “knowledge exchange” model where people can exchange their knowledge freely and meaningfully. This is a web based platform, easily accessible from laptops, tablets, or smartphones, so users can connect anytime, anywhere. Our visual style is modern, minimal, and trust-driven, with clean layouts, structured grids, and a consistent green-and-white palette that balances professionalism with accessibility. Gentle notification sounds mark important updates, like a new message, resource update, or deadline, while keeping the overall experience smooth and focused.
-3. 
+3. Process Flow
+![Process Flow for Skill Swap](Resources/Images/project_flow.jpg)
 
+4. User Interface 
+[[images/IMG20250917092212.jpg]]
+[[images/login.jpeg]]
+[[images/home.jpeg]]
 5.**Usage**:
 1. User Registration & Login
 2. Profile Setup
