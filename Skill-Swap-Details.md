@@ -3,7 +3,10 @@
 A very short description of the story (a few sentences), target platform, visual style
 and audio style.
 
-3. [[images/IMG20250917092212.jpg]]
+3. Process Flow
+![Process Flow for Skill Swap](Resources/Images/project_flow.jpg)
+
+4. [[images/IMG20250917092212.jpg]]
 
 5.**Usage**:
 1. User Registration & Login
