@@ -18,7 +18,10 @@ Session Review
 [[images/login.jpeg]]
 [[images/home.jpeg]]
 [[images/UserProfile.jpg]]
-![Process Flow for Skill Swap](Resources/Images/ResourcesTab.jpg)
+![Admin Profile image](Resources/Images/Admin_profile.jpg)
+![](Resources/Images/ResourcesTab.jpg)
+
+
 
 5.**Usage**:
     1. User Registration & Login
@@ -31,19 +34,18 @@ Session Review
 
 
 6. Asset
-    Images:
-        1. Head banner
-        2. Some promotional info in application
-        3. How it works for new user
-    Logos:
-        1. SkillSwap logo
-        2. Social platform logos
-        3. Third party application's logo (ex: Zoom, Google Meet etc.)
-    Icons:
-        1. Customized icon packs for different section(ex: Homepage, User, Admin, Messages, Session)
-        2. Message section Icons (send, recieve, add image/video)
-    Sound:
-        1. Notification sound
-        2. New Message sound
-        3. Error sound
-            
+    - **Images:**
+        - Head banner
+        - Some promotional info in application
+        - How it works for new user
+    - **Logos:**
+        - SkillSwap logo
+        - Social platform logos
+        - Third party application's logo (ex: Zoom, Google Meet etc.)
+    - **Icons:**
+        - Customized icon packs for different section (ex: Homepage, User, Admin, Messages, Session)
+        - Message section Icons (send, receive, add image/video)
+    - **Sound:**
+        - Notification sound
+        - New Message sound
+        - Error sound
