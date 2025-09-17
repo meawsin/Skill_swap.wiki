@@ -16,6 +16,7 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 [[images/IMG20250917092212.jpg]]
 [[images/login.jpeg]]
 [[images/home.jpeg]]
+[[images/UserProfile.jpg]]
 
 5.**Usage**:
 1. User Registration & Login
