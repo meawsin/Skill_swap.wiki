@@ -20,7 +20,8 @@ Session Review
 ![](Resources/Images/UserProfile.jpg)
 ![Admin Profile image](Resources/Images/Admin_profile.jpg)
 ![](Resources/Images/ResourcesTab.jpg)
-
+Search, Filters & category:
+![Search, Filters & category](Resources/Images/Search.jpg)
 
 
 5.**Usage**:
