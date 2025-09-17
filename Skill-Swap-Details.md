@@ -8,6 +8,7 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 [[images/IMG20250917092212.jpg]]
 [[images/login.jpeg]]
 [[images/home.jpeg]]
+
 5.**Usage**:
 1. User Registration & Login
 2. Profile Setup
