@@ -17,7 +17,7 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 Session Review
 [[images/login.jpeg]]
 [[images/home.jpeg]]
-[[images/UserProfile.jpg]]
+![](Resources/Images/UserProfile.jpg)
 ![Admin Profile image](Resources/Images/Admin_profile.jpg)
 ![](Resources/Images/ResourcesTab.jpg)
 
