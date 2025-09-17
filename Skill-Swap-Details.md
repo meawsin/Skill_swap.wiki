@@ -17,20 +17,21 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 Session Review
 [[images/login.jpeg]]
 [[images/home.jpeg]]
-[[images/UserProfile.jpg]]
+![](Resources/Images/UserProfile.jpg)
 ![Admin Profile image](Resources/Images/Admin_profile.jpg)
 ![](Resources/Images/ResourcesTab.jpg)
-
+Search, Filters & category:
+![Search, Filters & category](Resources/Images/Search.jpg)
 
 
 5.**Usage**:
-    1. User Registration & Login
-    2. Profile Setup
-    3. Skill Discovery & Matchmaking
-    4. Skill Swap Request & Session Scheduling
-    5. Live Collaboration and Messaging
-    6. Reviews & Ratings
-    7. Admin & Moderation Flow
+1.     User Registration & Login
+1.     Profile Setup
+1.     kill Discovery & Matchmaking
+1.     Skill Swap Request & Session Scheduling
+1.     Live Collaboration and Messaging
+1.     Reviews & Ratings
+1.     Admin & Moderation Flow
 
 
 6. Asset
