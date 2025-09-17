@@ -8,6 +8,7 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 [[images/IMG20250917092212.jpg]]
 [[images/login.jpeg]]
 [[images/home.jpeg]]
+![Process Flow for Skill Swap](Resources/Images/ResourcesTab.jpg)
 
 5.**Usage**:
 1. User Registration & Login
