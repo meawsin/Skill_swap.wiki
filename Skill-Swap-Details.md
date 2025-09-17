@@ -17,6 +17,8 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 Session Review
 [[images/login.jpeg]]
 [[images/home.jpeg]]
+[[images/UserProfile.jpg]]
+![Process Flow for Skill Swap](Resources/Images/ResourcesTab.jpg)
 
 5.**Usage**:
     1. User Registration & Login
