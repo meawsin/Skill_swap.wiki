@@ -14,9 +14,11 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 
 4. User Interface 
 [[images/IMG20250917092212.jpg]]
+Session Review
 [[images/login.jpeg]]
 [[images/home.jpeg]]
 [[images/UserProfile.jpg]]
+![Process Flow for Skill Swap](Resources/Images/ResourcesTab.jpg)
 
 5.**Usage**:
 1. User Registration & Login
