@@ -19,10 +19,29 @@ Session Review
 [[images/home.jpeg]]
 
 5.**Usage**:
-1. User Registration & Login
-2. Profile Setup
-3. Skill Discovery & Matchmaking
-4. Skill Swap Request & Session Scheduling
-5. Live Collaboration and Messaging
-6. Reviews & Ratings
-7. Admin & Moderation Flow
+    1. User Registration & Login
+    2. Profile Setup
+    3. Skill Discovery & Matchmaking
+    4. Skill Swap Request & Session Scheduling
+    5. Live Collaboration and Messaging
+    6. Reviews & Ratings
+    7. Admin & Moderation Flow
+
+
+6. Asset
+    Images:
+        1. Head banner
+        2. Some promotional info in application
+        3. How it works for new user
+    Logos:
+        1. SkillSwap logo
+        2. Social platform logos
+        3. Third party application's logo (ex: Zoom, Google Meet etc.)
+    Icons:
+        1. Customized icon packs for different section(ex: Homepage, User, Admin, Messages, Session)
+        2. Message section Icons (send, recieve, add image/video)
+    Sound:
+        1. Notification sound
+        2. New Message sound
+        3. Error sound
+            
