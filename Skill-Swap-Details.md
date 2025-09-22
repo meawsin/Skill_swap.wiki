@@ -18,18 +18,8 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 Session Review
 [[images/login.jpeg]]
 [[images/home.jpeg]]
-<<<<<<< HEAD
-![](Resources/Images/ResourcesTab.jpg)
-![User profile ui for Skill Swap](Resources/Images/messageflow.jpeg)
-=======
-![](Resources/Images/UserProfile.jpg)
-![Admin Profile image](Resources/Images/Admin_profile.jpg)
-![](Resources/Images/ResourcesTab.jpg)
-Search, Filters & category:
-![Search, Filters & category](Resources/Images/Search.jpg)
+![Process Flow for Skill Swap](Resources/Images/ResourcesTab.jpg)
 
-
->>>>>>> 642da8814bcf244f0a7ef4a5cc2b91e2d3a8801e
 5.**Usage**:
 1.     User Registration & Login
 1.     Profile Setup
