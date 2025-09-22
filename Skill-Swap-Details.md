@@ -13,16 +13,17 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 ![Process Flow for Skill Swap](Resources/Images/project_flow.jpg)
 ![message Flow for Skill Swap](Resources/Images/messageflow.jpeg)
 
-4. User Interface 
+**4. User Interface** 
+
+![Search/Filter page](Resources/Images/Search-filter.jpg)
 [[images/IMG20250917092212.jpg]]
 ![User profile ui for Skill Swap](Resources/Images/userprofile.jpeg)
-Session Review
 [[images/login.jpeg]]
 [[images/home.jpeg]]
-![Process Flow for Skill Swap](Resources/Images/ResourcesTab.jpg)
+![](Resources/Images/ResourcesTab.jpg)
 
 
-5.**Usage**:
+**5.Usage**:
 1.     User Registration & Login
 2.     Profile Setup
 3.     kill Discovery & Matchmaking
