@@ -21,7 +21,7 @@ In a world where learning is no longer limited to classrooms, SkillSwap introduc
 [[images/login.jpeg]]
 [[images/home.jpeg]]
 ![](Resources/Images/ResourcesTab.jpg)
-[[images/unnamed.jpg]]
+[[images/unnamed.png]]
 
 **5.Usage**:
 1.     User Registration & Login
