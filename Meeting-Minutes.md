@@ -5,7 +5,7 @@ Note Taker: _Md. Shehab Uddin_
 Attendees: All 
 
 Agenda:
-**### Finalize documentation tool & coding standard. **
+### Finalize documentation tool & coding standard.
 
 Discussion Points:
 Mridula,Mohsin and Rinvy presented their researched coding standard.
