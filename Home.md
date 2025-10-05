@@ -23,3 +23,4 @@ actual images, just a clear list of what is needed.
 
 
 You can view the project requirements here: [Software Requirements Specification (SRS.pdf)](SRS.pdf)
+[Download the Coding Standards document](Coding-Standards.pdf)
