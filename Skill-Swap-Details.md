@@ -11,28 +11,26 @@ Skill Swap
 In a world where learning is no longer limited to classrooms, SkillSwap introduces a “knowledge exchange” model where people can exchange their knowledge freely and meaningfully. This is a web based platform, easily accessible from laptops, tablets, or smartphones, so users can connect anytime, anywhere. Our visual style is modern, minimal, and trust-driven, with clean layouts, structured grids, and a consistent green-and-white palette that balances professionalism with accessibility. Gentle notification sounds mark important updates, like a new message, resource update, or deadline, while keeping the overall experience smooth and focused.
 3. Process Flow
 ![Process Flow for Skill Swap](Resources/Images/project_flow.jpg)
+![message Flow for Skill Swap](Resources/Images/messageflow.jpeg)
 
-4. User Interface 
+**4. User Interface** 
+
+![Search/Filter page](Resources/Images/Search-filter.jpg)
 [[images/IMG20250917092212.jpg]]
-Session Review
+![User profile ui for Skill Swap](Resources/Images/userprofile.jpeg)
 [[images/login.jpeg]]
 [[images/home.jpeg]]
-![](Resources/Images/UserProfile.jpg)
-![Admin Profile image](Resources/Images/Admin_profile.jpg)
 ![](Resources/Images/ResourcesTab.jpg)
-Search, Filters & category:
-![Search, Filters & category](Resources/Images/Search.jpg)
+[[images/unnamed.png]]
 
-
-5.**Usage**:
+**5.Usage**:
 1.     User Registration & Login
-1.     Profile Setup
-1.     kill Discovery & Matchmaking
-1.     Skill Swap Request & Session Scheduling
-1.     Live Collaboration and Messaging
-1.     Reviews & Ratings
-1.     Admin & Moderation Flow
-
+2.     Profile Setup
+3.     kill Discovery & Matchmaking
+4.     Skill Swap Request & Session Scheduling
+5.     Live Collaboration and Messaging
+6.     Reviews & Ratings
+7.     Admin & Moderation Flow
 
 6. Asset
     - **Images:**
