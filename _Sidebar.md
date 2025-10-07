@@ -47,7 +47,7 @@
 </a>
 
 ## 3. SRS
-<a href="https://github.com/meawsin/Skill_swap/blob/main/resources/SRS.pdf" target="_blank">
+<a href="https://github.com/meawsin/Skill_swap/blob/main/resources/SRS-Upadte-7.10.2025.pdf" target="_blank">
   <div style="
     display: inline-block;
     background: linear-gradient(145deg, #00c853, #69f0ae);
