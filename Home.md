@@ -25,3 +25,5 @@ actual images, just a clear list of what is needed.
 You can view the project requirements here: [Software Requirements Specification (SRS.pdf)](SRS.pdf)
 
 You can view the Coding Standards here: [Coding Standards document](Coding-Standards.pdf)
+
+You can view the Documentation tool details here: [Doc Tool JSDoc by Santo.pdf](https://github.com/user-attachments/files/22751180/Doc.Tool.JSDoc.by.Santo.pdf)
